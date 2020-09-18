@@ -30,7 +30,7 @@ namespace Aoe2AISharpSample
 }
 ```
 
-Then, It will be Outputted the following AI script.
+Then, it will output the following AI script.
 
 ```
 ;Train villager
