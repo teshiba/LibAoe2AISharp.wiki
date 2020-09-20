@@ -1,8 +1,8 @@
 Villagers become stronger by researching loom.
 
-It is better the research is finished during the Dark age.
+The research should be completed in the Dark age.
 
-In the Dark Ages, to research "loom" when the villager count becomes 7 or train villager is not available, write the following C# code.
+In the Dark age, to research "loom" when the villager count becomes 7 or villager cannot be trained, write the following C# code.
 
 ```C#
 using System;
