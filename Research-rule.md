@@ -28,6 +28,7 @@ namespace Aoe2AISharpSample
             : base(ri.loom)
         {
             Facts.Add(
+                new current_age(relop.eq, age.dark_age),
                  !new can_train(unit.villager)
                 | new unit_type_count(unit.villager, relop.ge, villagerCount)
                 );
@@ -43,6 +44,7 @@ Then, it will output the following AI script.
 ;Research loom
 (defrule
     (can-research ri-loom) ;Can research loom?
+    (current-age == dark-age) ;Check dark-age
     (or
         (not (can-train villager)) ;Can train villager?
         (unit-type-count villager >= 7) ;Check count : unit villager
