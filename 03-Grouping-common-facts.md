@@ -1,11 +1,9 @@
-CommandCollection class can group each defrules.
+CommandCollection class can group each defrules.  
+And the class can have common Facts of each defrules.  
 
-And the class can have common Facts of each defrules.
+TrainVillager and ResearchLoom have a common Fact, which is current_age.  
+So if the common Facts contains current_age Fact, each TrainVillager and ResearchLoom don't have to current_age Fact.  
 
-TrainVillager and ResearchLoom have a common Fact, which is current_age.
-
-So if the common Facts contains current_age Fact, each TrainVillager and ResearchLoom don't have to current_age Fact.
-  
 To make defrules that have a common current_age Fact, write the following C # code.
 
 ```C#
