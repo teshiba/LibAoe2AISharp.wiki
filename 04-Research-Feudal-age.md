@@ -1,7 +1,7 @@
 After build 2 buildings,  the Feudal age will be able to research.  
-And to research faster, training villagers should be continued and need some houses.  
+And to start researching faster, training villagers should be continued and need some houses.  
 
-To tell the researching status, LibAoe2AISharp sets goal-ID automatically, after research Feudal age.  
+To tell the researching status, LibAoe2AISharp outputs a script which sets goal-ID, after research Feudal age.  
 But AgeStateCollection class and InitGoalId class are needed to output goal-ID.  
 
 To research Feudal age and build a barrack and 6 farms during researching Feudal age, write the following C # code.  
@@ -58,7 +58,7 @@ Then, it will output the following AI script.
 
 ```
 ;===============================================================================
-;description: framework defined goal
+; description: framework defined goal
 ; Initialize goal ID parameters
 ;===============================================================================
 (defconst AgeState 1) ;goal-id[1] Age transit state
