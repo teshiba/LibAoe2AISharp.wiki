@@ -1,4 +1,4 @@
-To research the feudal age faster while continuing to train villagers, the resource gatherer percentage should be adjusted as necessary.  
+To research the feudal age faster while training villagers, the resource gatherer percentage should be adjusted as necessary.  
 To adjust resource gatherer percentage, write the following C # code.
 
 ```C#
