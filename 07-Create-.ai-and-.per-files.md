@@ -7,7 +7,7 @@ Those name are AIFileSample.ai, AIFileSample.per, and AIFileSamplePerFileSample.
 The folder path is for Definitive Edition on Steam.
 The path can be changed if necessary.
 
-In this code, some instances of the AI command class are set to the return value of the GetCommandGroups() method of the PerFile class.   
+In this code, some AI command class instances are set to the return value of the GetCommandGroups() method of the PerFile class.   
 This will output the AI script to the .per file instead of the console output by the ToScript() method.
 
 ```C#
