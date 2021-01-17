@@ -1,4 +1,4 @@
-In the Dark age, it is necessary to limit the number of training villagers for research next Feudal age.
+In the Dark age, it is necessary to limit training villagers for research next Feudal age.
 
 To train up to 24 villagers in the Dark age, write the following C # code.
 
