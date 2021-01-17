@@ -1,14 +1,13 @@
-To load the AI script in the game, need to place a .ai and a .per file(or some additional .per files) in a specific folder, which is  
-"C:\Program Files (x86)\Steam\steamapps\common\AoE2DE\resources\_common\ai".
+A .ai and a .per file(or some additional per files) are needed to place in a specific folder.
 
-The following C # code outputs 3 files into the AI directory of AoE2DE.  
+The following C # code outputs three files into the AI directory of AoE2DE.  
 Those name are AIFileSample.ai, AIFileSample.per, and AIFileSamplePerFileSample.per.   
 
 The folder path is for Definitive Edition on Steam.
 The path can be changed if necessary.
 
-In this code, some AI command class instances are set to the return value of the GetCommandGroups() method of the PerFile class.   
-This will output the AI script to the .per file instead of the console output by the ToScript() method.
+In this code, set some AI command class instances to the return value of the GetCommandGroups() method of the PerFile class.   
+Those codes output the AI script to the .per file instead of a console output by the ToScript() method.
 
 ```C#
 using System.Collections.Generic;
